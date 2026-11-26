@@ -1,6 +1,8 @@
 # The Worst Pizza Topping
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/c/u-motasimfuad-the-worst-pizza-topping-062c6893)
+[![make.fun · u-motasimfuad-the-worst-pizza-topping-062c6893](https://make.fun/badge/u-motasimfuad-the-worst-pizza-topping-062c6893.svg)](https://make.fun/bounty/u-motasimfuad-the-worst-pizza-topping-062c6893?utm_source=github&utm_medium=readme&utm_campaign=u-motasimfuad-the-worst-pizza-topping-062c6893)
+[![rank](https://make.fun/badge/u-motasimfuad-the-worst-pizza-topping-062c6893/rohanajesika/worst-pizza-topping/rank.svg)](https://make.fun/bounty/u-motasimfuad-the-worst-pizza-topping-062c6893/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-motasimfuad-the-worst-pizza-topping-062c6893)
+[![reward](https://make.fun/badge/u-motasimfuad-the-worst-pizza-topping-062c6893/rohanajesika/worst-pizza-topping/reward.svg)](https://make.fun/bounty/u-motasimfuad-the-worst-pizza-topping-062c6893?utm_source=github&utm_medium=readme&utm_campaign=u-motasimfuad-the-worst-pizza-topping-062c6893)
 
 Entry for the make.fun competition **"The Worst Pizza Topping"**
 (`u-motasimfuad-the-worst-pizza-topping-062c6893`): one funny line, under
